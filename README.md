@@ -53,6 +53,11 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 5. The ammeter and voltmeter readings are observed for different loads up to the rated current by closing DPST switch 2.
 6. After tabulating all the readings, the load is brought to its initial position.
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
+### CIRCUIT DIAGRAM
+Load Circuit
+<img width="1622" height="1080" alt="image" src="https://github.com/user-attachments/assets/57ec451a-f162-442d-96fa-ba56bd1cadee" />
+Open Circuit
+<img width="1600" height="945" alt="image" src="https://github.com/user-attachments/assets/880f1e83-ec77-4b3c-9035-26166fdc7f4a" />
 
 
 ## SIMULATION USING VIRTUAL LAB (IIT ROORKEE)
@@ -70,6 +75,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 *[ <img width="1600" height="719" alt="exp2 3" src="https://github.com/user-attachments/assets/b648a916-d427-4106-8d0f-070060d6082d" />
 ]*
+
 
 **Figure 3:** Virtual Lab simulation – load test
 
